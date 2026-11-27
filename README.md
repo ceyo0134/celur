@@ -1,6 +1,6 @@
 # CELUR
 
-CELUR is an original, touch-friendly Python/Pygame arcade combat-racing prototype. It starts with procedural vector graphics and no external art or audio files.
+CELUR is a touch-friendly Python/Pygame low-poly 3D arcade combat racer. The track, roadside structures, pickups, and polygonal cars are built from 3D world geometry and rendered with perspective projection; it is not a 2D sprite racer.
 
 ## Run on Android (Termux)
 
@@ -14,12 +14,12 @@ Turn the phone sideways. Hold the left and right buttons to steer; tap the light
 
 ## Current prototype
 
-- Perspective scrolling road with a neon night look
+- Low-poly 3D road, curving terrain, roadside structures, and polygonal car meshes
 - Opponents, collisions, score, and three-hit damage
 - Nitro, shock pulse, and shield pickups
 - Touch controls and keyboard support
 
-CELUR is a work in progress. The project is written from scratch and currently uses its own placeholder gameplay and visuals.
+CELUR is a work in progress. The project is written from scratch and uses original procedural geometry and placeholder race content.
 
 ## Build APK from GitHub
 
