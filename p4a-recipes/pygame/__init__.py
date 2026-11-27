@@ -12,6 +12,8 @@ class CelurPygameRecipe(Pygame2Recipe):
     def prebuild_arch(self, arch):
         source_dir = Path(self.get_build_dir(arch.arch))
         template = source_dir / "buildconfig" / "Setup.Android.SDL2.in"
+        sprite_cython = source_dir / "src_c" / "cython" / "pygame" / "_sprite.pyx"
+        sprite_cython.unlink(missing_ok=True)
         if template.exists():
             data = template.read_text()
             data = data.replace(
